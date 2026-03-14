@@ -19,7 +19,7 @@ The website shows a basic travel themed layout where users can explore travel de
 git clone https://github.com/rani-das/travelearth.git
 ```
 
-2. Open the project folder.
+2. Open the practice folder.
 
 3. Open index.html in any browser.
 
